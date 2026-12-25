@@ -4,7 +4,7 @@
 
 **เล่นออนไลน์:** https://pid924.github.io/SnakeWar/ (เวอร์ชันเว็บ) · https://pid924.github.io/SnakeWar/3d/ (เวอร์ชัน 3D)
 
-โฟลเดอร์ `godot/` คือโปรเจกต์ Godot ของเวอร์ชัน 3D ส่วน `3d/` คือไฟล์ที่ export เป็นเว็บแล้ว (export ใหม่ได้จาก Godot: Project → Export → Web)
+เวอร์ชัน 3D อยู่ที่ `3d/index.html` สร้างด้วย [three.js](https://threejs.org) (r160, ไฟล์อยู่ใน `3d/vendor/` สัญญาอนุญาต MIT) กติกาเหมือนเวอร์ชันเว็บทุกอย่าง เปิดไฟล์ผ่านเว็บเซิร์ฟเวอร์ได้เลย ไม่ต้อง build
 
 ## วิธีเล่น
 
